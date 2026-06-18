@@ -1,0 +1,56 @@
+{
+  "project_type": "ecommerce",
+  "modules": [
+    "products",
+    "cart",
+    "checkout",
+    "users",
+    "orders",
+    "carbon_offset",
+    "sustainability"
+  ],
+  "pages": [
+    "home",
+    "products",
+    "product_details",
+    "cart",
+    "checkout",
+    "login",
+    "register",
+    "profile",
+    "admin_dashboard",
+    "carbon_offset",
+    "sustainability"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "products",
+      "product_details",
+      "cart",
+      "login",
+      "register",
+      "carbon_offset",
+      "sustainability"
+    ],
+    "user": [
+      "home",
+      "products",
+      "product_details",
+      "cart",
+      "checkout",
+      "profile",
+      "orders",
+      "carbon_offset",
+      "sustainability"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "products_manage",
+      "orders_manage",
+      "users_manage",
+      "carbon_offset_manage",
+      "sustainability_manage"
+    ]
+  }
+}
